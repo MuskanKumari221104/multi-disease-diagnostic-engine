@@ -1,0 +1,17 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      MODEL_DIR: artifacts
+      DATABASE_URL: postgresql://demo:demo@db:5432/diagnostics
+    depends_on: [db]
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: demo
+      POSTGRES_PASSWORD: demo
+      POSTGRES_DB: diagnostics
+    volumes: [pgdata:/var/lib/postgresql/data]
+volumes:
+  pgdata:

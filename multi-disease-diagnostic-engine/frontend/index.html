@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-Disease Diagnostic Engine</title><link rel="stylesheet" href="/static/styles.css"></head>
+<body><div class="shell"><aside class="sidebar"><div class="brand"><div class="brand-icon">✚</div><div><b>MedAI</b><small>DIAGNOSTIC ENGINE</small></div></div>
+<div class="nav-label">WORKSPACE</div><a class="nav active">▦ &nbsp; Overview</a><a class="nav">⌁ &nbsp; Predictions</a>
+<div class="side-note"><span class="pulse"></span> Demo environment</div><div class="side-bottom">AI ENGINEERING<br><b>Portfolio project · v1.0</b></div></aside>
+<main><header><div><div class="eyebrow">AI-POWERED HEALTH ANALYTICS</div><h1>Diagnostic overview</h1><p class="muted">Explore the multi-model prediction demo.</p></div><div class="status"><span class="pulse"></span><span id="apiStatus">Checking API…</span></div></header>
+<section class="stats"><article class="stat"><span>AVAILABLE MODELS</span><strong>03</strong><small>Diabetes · Heart · Breast cancer</small></article>
+<article class="stat"><span>INFERENCE API</span><strong>REST</strong><small>FastAPI · JSON endpoints</small></article><article class="stat"><span>DEPLOYMENT</span><strong>Cloud-ready</strong><small>Docker · AWS examples</small></article></section>
+<section class="panel"><div class="panel-head"><div><div class="eyebrow">PREDICTION WORKSPACE</div><h2>Run a sample prediction</h2><p class="muted">Choose a model and enter sample numeric features.</p></div><span class="tag">DEMO ONLY</span></div>
+<label for="disease">MODEL</label><select id="disease" onchange="renderFields()"><option value="diabetes">Diabetes prediction demo</option><option value="heart">Heart disease demo</option><option value="breast-cancer">Breast cancer demo</option></select>
+<div id="fields" class="fields"></div><button id="run" onclick="predict()">Run prediction <span>→</span></button><div id="result" class="result hidden" aria-live="polite"></div></section>
+<div class="disclaimer">⚠ Educational demonstration only. Uses synthetic training data and is not validated for clinical use. Never use this output for healthcare decisions.</div>
+<footer>Python · PyTorch · XGBoost · FastAPI · AWS</footer></main></div><script src="/static/app.js"></script></body></html>
